@@ -1,0 +1,18 @@
+div{
+    background-color: bisque;
+    padding: 10px;
+    border: 8px solid violet;
+    border-radius: 30px;
+    margin: 15px;
+    width: 350px;
+    height: 200px;
+
+}
+
+div p:first-child{
+    background-color: yellow;
+    color: red;
+}
+p{
+    color:cornflowerblue;
+}

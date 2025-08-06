@@ -1,0 +1,9 @@
+div{
+    border: 2px solid red;
+}
+img{
+    float: right;
+}
+.one{
+    clear: right;
+}

@@ -1,0 +1,19 @@
+.container{
+    height: 50vh;
+    background-color: bisque;
+    display :flex;
+    flex-direction:row;
+    align-content: flex-start;
+    flex-flow: row wrap;
+
+    /* justify-content: center; */
+    align-items: center;
+    gap:8px 5px;
+}
+.item{
+    border: 2px solid;
+    width: 42px;
+    height: 42px;
+    margin: 2px;
+
+}

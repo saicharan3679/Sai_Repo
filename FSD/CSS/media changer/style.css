@@ -1,0 +1,11 @@
+body{
+    background-color: burlywood;
+    
+}
+                        
+@media only screen and (max-width:455px){
+                   /*bracket lo  (orientation:potrait) */
+    body{
+        background-color: red;
+    }
+}

@@ -1,0 +1,32 @@
+.one{
+    margin: 30px;
+    padding:34px;
+    border: 2px solid rgb(18, 105, 27);
+    box-shadow: -3px 3px 9px 4px green ;
+}
+#two{
+    margin: 5px;
+    text-shadow:  5px 6px 5px brown;;
+    
+    outline: 5px solid red;
+    outline-style: dashed;
+    outline-offset: 1px;
+}
+div nav ul li{
+    /* display:inline-flex; */
+    /* padding: 20px ; */
+    color: rgb(69, 21, 69);
+    /* list-style: none; */
+    /* list-style:devanagari ; */
+    list-style:url("https://png.pngtree.com/png-clipart/20250102/original/pngtree-ganesha-aum-hindu-wedding-card-diwali-png-image_18952342.png");
+}
+
+/* .three{
+      display:block;
+      color: violet;
+      list-style: devanagari;
+    } 
+      not change symbol
+ */
+
+/* in nested only symbols will change */

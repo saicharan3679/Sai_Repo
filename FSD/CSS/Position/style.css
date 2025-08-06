@@ -1,0 +1,36 @@
+.parent{
+    border: 4px solid rgb(155, 0, 122);
+    margin: 20px;
+    padding: 25px;
+    
+
+}
+.box{
+    padding:50px;
+    margin: 7px;
+    border: 2px solid;
+    height: 30vh;
+
+
+
+}
+.box2{
+    background-color:rgba(0, 0, 255, 0.495);
+    position:sticky;
+    width: 80vw;
+    top: 0px;
+    left: 30px;
+    right: 40px;
+    /* filter:brightness(30px); */
+
+}
+.box1{
+    background-color: brown;
+}
+.box3{
+    background-color:rgba(0, 0, 139, 0.559);
+
+}
+.box4{
+    background-color: rgba(11, 71, 15, 0.847);
+}

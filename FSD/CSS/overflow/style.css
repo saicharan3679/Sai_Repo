@@ -1,0 +1,15 @@
+div{
+    display:inline-block;
+    margin:20px;
+    border-radius: 0px;
+    text-align: center;
+    width: 20vw;
+    height: 30vh;
+    border: 2px solid yellowgreen;
+    box-shadow: 2px 3px 4px 6px rgb(99, 4, 4);
+    overflow:auto;
+    
+    /* overflow: scroll hidden; */
+    /* text-wrap: nowrap; */
+    
+}

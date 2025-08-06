@@ -1,0 +1,19 @@
+
+div.one{
+    margin:auto;
+    padding: 0px;
+    border:3px solid blue;
+    color: aqua;
+
+}
+div.two {
+    margin:auto;
+    padding: 15px;
+    border:3px solid greenyellow;
+    color: brown;
+    width: 80vw;
+    min-width: 50px;
+    height: auto;
+
+
+}

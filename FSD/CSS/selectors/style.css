@@ -1,0 +1,30 @@
+*{
+    background-color: bisque;
+    color: black;
+}
+a:visited{
+    color: aqua;
+}
+a:hover{
+    color: darkmagenta;
+}
+div.boxes{
+    border: 2px solid;
+    margin: 7px;
+    border-radius:15px;
+}
+.boxes::before{
+    content: "text in css sheet";
+    color: blue;
+}
+.box::selection{
+    color: rgb(47, 30, 75);
+    background-color: yellow;
+
+}
+.box::first-letter{
+    font-size:40px;
+    color :rgb(26, 131, 35);
+    text-transform: capitalize;
+}
+

@@ -1,0 +1,27 @@
+:root{
+    --primary-color:rgba(3, 50, 107, 0.904);
+    --secondary-color:rgba(18, 102, 203, 0.664);
+    --text-color:white;
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    color: var(--text-color);
+}
+body{
+    background-color: var(--secondary-color);
+}
+nav{
+    background-color:var(--primary-color);
+    padding: 10px 10px;
+    
+}
+nav ul li a{
+    text-decoration: none;
+}
+
+ul li{
+    list-style:none;
+    display: inline;
+    padding: 16px 16px;
+}

@@ -1,0 +1,25 @@
+.container{
+            display: grid;
+            border: 2px solid rgb(90, 10, 10);
+            background-color: bisque;
+            
+            grid-template-rows: 1fr 1fr 1fr;
+            grid-template-columns: 120px 100px 120px;
+            gap: 10px 20px;
+            width: 80vw;
+            height: 60vh; 
+            justify-items:center;
+            align-items: center;
+            justify-content: center;
+
+}
+.item{
+        width: 70px;
+        height: 50px;
+        border:2px solid rgb(19, 19, 113) ;   
+        background-color: rgba(144, 63, 219, 0.728);
+}
+.item4{
+    align-self: start;
+    justify-self:end;
+}
