@@ -165,23 +165,24 @@ a:hover{
 .page{
     padding-top: 10px;
     align-content:space-between;
-    position:fixed;
+    /* position:sticky; */
     top: 0;
-    right: 0;
-    left: 0;
-    bottom: 0;
-}
+    
+    
+} 
 
 .container1{
     display: block;
     align-items: center;
     justify-content: center;
     line-height: 20px;
-    /* position: fixed; */
+    position: sticky;
+    top: 0;
     padding-top: 8px;
 
     min-height: 420px;
-    width:20px;
+    width:80px;
+
     /* background-color: rgba(128, 128, 128, 0.05); */
    
 }
@@ -247,7 +248,7 @@ a:hover{
 }
 .index .head3{
     position: sticky;
-    top: 0;
+    top: 0; 
     background-color: white;
 }
 .head3  span{
